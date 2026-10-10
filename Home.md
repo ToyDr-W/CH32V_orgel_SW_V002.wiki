@@ -17,6 +17,8 @@ Welcome to the CH32_orgel_SW_V002 wiki!
 <img width="24%" alt="231120_kitty" src="https://github.com/user-attachments/assets/810be3ef-2e6a-45f4-9f3b-bd850fc3205d" />
 <img width="24%" alt="240401_Minnie" src="https://github.com/user-attachments/assets/4ca02377-3968-4ec9-8993-47ff92a22376" />
 <img width="24%" alt="241213_TOHMAS (0)" src="https://github.com/user-attachments/assets/abe6f792-50db-4320-bf66-75c55349ef76" />
+  <br>
+  <em>▲ 過去には CH32V003を使っていたが、低電圧での稼働は無理だった。</em>
 </p>
 
 ---
