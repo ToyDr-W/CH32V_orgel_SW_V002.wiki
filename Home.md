@@ -70,6 +70,9 @@ Welcome to the CH32V_orgel_SW_V002 wiki!
 最新版のCH32V電子オルゴールをベースにして、過去のプロジェクトから思い入れのある音源データなどを取り込み、GitHubに追加登録しました。
 これで、今後のおもちゃ修理やリサイクルおもちゃ制作に使えそうなプロジェクトは、これを叩き台にして共同作業でカスタマイズすることが可能になります。
 
+回路図と基板レイアウトは、16ピンパッケージのデバイス用を例示しています。
+
+
 ### ⚙ 回路図 (Circuit Schematic)
 <p align="center">
 <img width="80%" alt="CH32_oregl_SW_V002_SPI_BTL" src="https://github.com/user-attachments/assets/05166bad-8d05-4879-93a7-28d59aae803e" />
