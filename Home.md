@@ -79,12 +79,12 @@ Welcome to the CH32_orgel_SW_V002 wiki!
   <em>▲ 基板レイアウト表面（上：EasyEDAの画面 / 下：3Dイメージ）</em>
   <br>
   <br>
-  <br>
 <img width="45%" alt="261010_CH32_orgel_V002_SPI_BTL (2)" src="https://github.com/user-attachments/assets/2df61968-0348-4762-8c17-250cad9870a1" />
   <br>
   <em>▲ 基板レイアウト裏面（メッシュGND仕様）</em>
   <br>
 </p>
+  <br>
 
 ### 💡 プロトタイプで面実装（SMD）の練習
 1. **手はんだ付けの練習**: 表面実装IC（CH32V等）のはんだ付けには、フラックスを活用するのがコツです。
