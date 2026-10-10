@@ -63,7 +63,7 @@ Welcome to the CH32_orgel_SW_V002 wiki!
 
 ### ⚙ 回路図 (Circuit Schematic)
 <p align="center">
-<img width="80%" alt="CH32_oregl_SW_V002_SPI_BTL" src="https://github.com/user-attachments/assets/469eaafc-7308-4938-b9a2-b79d0d0208fd" />
+<img width="80%" alt="CH32_oregl_SW_V002_SPI_BTL" src="https://github.com/user-attachments/assets/05166bad-8d05-4879-93a7-28d59aae803e" />
   <br>
   <em>▲ orgel_SW_V002A4M6 回路図</em>
   <br>
@@ -74,10 +74,15 @@ Welcome to the CH32_orgel_SW_V002 wiki!
 
 <p align="center">
 <!-- 表面と裏面の画像を横に並べたい場合は、2つのimgタグを連続して書きます -->
-<img width="40%" alt="261010_CH32_orgel_V002_SPI_BTL (1)" src="https://github.com/user-attachments/assets/72cf3055-5883-42d2-aba4-5ae4983fedad" />
-<img width="40%" alt="261010_CH32_orgel_V002_SPI_BTL (2)" src="https://github.com/user-attachments/assets/2df61968-0348-4762-8c17-250cad9870a1" />
+<img width="45%" alt="261010_CH32_orgel_V002_SPI_BTL (1)" src="https://github.com/user-attachments/assets/72cf3055-5883-42d2-aba4-5ae4983fedad" />
   <br>
-  <em>▲ 基板レイアウト（表面の3Dイメージ / 裏面はメッシュGND仕様）</em>
+  <em>▲ 基板レイアウト表面（上：EasyEDAの画面 / 下：3Dイメージ）</em>
+  <br>
+  <br>
+  <br>
+<img width="45%" alt="261010_CH32_orgel_V002_SPI_BTL (2)" src="https://github.com/user-attachments/assets/2df61968-0348-4762-8c17-250cad9870a1" />
+  <br>
+  <em>▲ 基板レイアウト裏面（メッシュGND仕様）</em>
   <br>
 </p>
 
