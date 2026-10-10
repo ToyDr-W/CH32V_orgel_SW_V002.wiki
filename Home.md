@@ -74,9 +74,8 @@ Welcome to the CH32_orgel_SW_V002 wiki!
 
 <p align="center">
 <!-- 表面と裏面の画像を横に並べたい場合は、2つのimgタグを連続して書きます -->
-<img width="860" height="1160" alt="261010_CH32_orgel_V002_SPI_BTL (1)" src="https://github.com/user-attachments/assets/72cf3055-5883-42d2-aba4-5ae4983fedad" />
-<img width="45%" alt="261010_CH32_orgel_V002_SPI_BTL (2)" src="https://github.com/user-attachments/assets/2df61968-0348-4762-8c17-250cad9870a1" />
-<img width="45%" alt="261010_CH32_orgel_V002_SPI_BTL (1)" src="https://github.com/user-attachments/assets/02159557-2685-48fa-8c0c-505a8546a126" />
+<img width="40%" alt="261010_CH32_orgel_V002_SPI_BTL (1)" src="https://github.com/user-attachments/assets/72cf3055-5883-42d2-aba4-5ae4983fedad" />
+<img width="40%" alt="261010_CH32_orgel_V002_SPI_BTL (2)" src="https://github.com/user-attachments/assets/2df61968-0348-4762-8c17-250cad9870a1" />
   <br>
   <em>▲ 基板レイアウト（表面の3Dイメージ / 裏面はメッシュGND仕様）</em>
   <br>
