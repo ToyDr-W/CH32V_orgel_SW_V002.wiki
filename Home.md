@@ -9,6 +9,7 @@ Welcome to the CH32_orgel_SW_V002 wiki!
 ---
 
 ## 🌟 プロジェクトの概要と特徴
+- **低電圧で動作**: 最低動作電圧は2.0V(ADC使用時は2.4V)で、電池2本での運用に向いている。
 - **高音質再生**: SPI接続のフラッシュメモリ（または内蔵）から、IMA-ADPCM形式の音声をクリアに再生。
 - **おもちゃ修理に最適**: 8ピン/16/20ピンの回路をベースに、各種スイッチ（SW、CdS、CVD）による制御に対応。
 - **低コスト**: 10cm角の基板に6〜9枚を面付け可能（1枚あたり数十円の超低コスト）。
@@ -18,7 +19,7 @@ Welcome to the CH32_orgel_SW_V002 wiki!
 <img width="24%" alt="240401_Minnie" src="https://github.com/user-attachments/assets/4ca02377-3968-4ec9-8993-47ff92a22376" />
 <img width="24%" alt="241213_TOHMAS (0)" src="https://github.com/user-attachments/assets/abe6f792-50db-4320-bf66-75c55349ef76" />
   <br>
-  <em>▲ 過去には CH32V003を使っていたが、低電圧での稼働は無理だった。</em>
+  <em>▲ 過去には CH32V003を使っていたが、電池2本での運用には無理があった。</em>
 </p>
 
 ---
