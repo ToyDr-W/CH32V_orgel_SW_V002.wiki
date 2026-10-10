@@ -13,10 +13,10 @@ Welcome to the CH32_orgel_SW_V002 wiki!
 - **おもちゃ修理に最適**: 8ピン/16/20ピンの回路をベースに、各種スイッチ（SW、CdS、CVD）による制御に対応。
 - **低コスト**: 10cm角の基板に6〜9枚を面付け可能（1枚あたり数十円の超低コスト）。
 <p align="center">
-<img width="40%" alt="SW_J4M6_CdS231018 (3)" src="https://github.com/user-attachments/assets/bfc35774-2e7f-43c2-8bd9-9ac9873b169d" />
-<img width="40%" alt="231120_kitty" src="https://github.com/user-attachments/assets/810be3ef-2e6a-45f4-9f3b-bd850fc3205d" />
-<img width="40%" alt="240401_Minnie" src="https://github.com/user-attachments/assets/4ca02377-3968-4ec9-8993-47ff92a22376" />
-<img width="40%" alt="241213_TOHMAS (0)" src="https://github.com/user-attachments/assets/abe6f792-50db-4320-bf66-75c55349ef76" />
+<img width="24%" alt="SW_J4M6_CdS231018 (3)" src="https://github.com/user-attachments/assets/bfc35774-2e7f-43c2-8bd9-9ac9873b169d" />
+<img width="24%" alt="231120_kitty" src="https://github.com/user-attachments/assets/810be3ef-2e6a-45f4-9f3b-bd850fc3205d" />
+<img width="24%" alt="240401_Minnie" src="https://github.com/user-attachments/assets/4ca02377-3968-4ec9-8993-47ff92a22376" />
+<img width="24%" alt="241213_TOHMAS (0)" src="https://github.com/user-attachments/assets/abe6f792-50db-4320-bf66-75c55349ef76" />
 </p>
 
 ---
