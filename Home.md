@@ -109,8 +109,8 @@ Welcome to the CH32V_orgel_SW_V002 wiki!
 <details>
 <summary>クリックして詳細を展開 / Click to view details</summary>
 
-### 📄 更新情報
-- **2026/10/10**: 初版リリース。SW0-3、CdS、CVD0-1によるトリガー動作確認。SPI-ADPCMサポート。
+### 📄 本リポジトリの更新情報
+- **2026/10/14**: v1.0.0 （GitHub開始時、安定版）
 
 </details>
 
