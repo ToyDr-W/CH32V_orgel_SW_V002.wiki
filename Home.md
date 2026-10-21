@@ -86,12 +86,12 @@ Welcome to the CH32V_orgel_SW_V002 wiki!
 
 <p align="center">
 <!-- 表面と裏面の画像を横に並べたい場合は、2つのimgタグを連続して書きます -->
-<img width="45%" alt="261010_CH32_orgel_V002_SPI_BTL (1)" src="https://github.com/user-attachments/assets/72cf3055-5883-42d2-aba4-5ae4983fedad" />
+<img width="45%" alt="orgel_SW_V002_SPI_BTL (1)" src="https://github.com/user-attachments/assets/fab5f1a5-0a78-454f-90d3-118fac581908" />
   <br>
   <em>▲ 基板レイアウト表面（上：EasyEDAの画面 / 下：3Dイメージ）</em>
   <br>
   <br>
-<img width="45%" alt="261010_CH32_orgel_V002_SPI_BTL (2)" src="https://github.com/user-attachments/assets/2df61968-0348-4762-8c17-250cad9870a1" />
+<img width="45%" alt="orgel_SW_V002_SPI_BTL (2)" src="https://github.com/user-attachments/assets/dfc07324-f9dd-4af8-9f0d-7bb56758d3ce" />
   <br>
   <em>▲ 基板レイアウト裏面（メッシュGND仕様）</em>
   <br>
@@ -110,6 +110,7 @@ Welcome to the CH32V_orgel_SW_V002 wiki!
 <summary>クリックして詳細を展開 / Click to view details</summary>
 
 ### 📄 本リポジトリの更新情報
+- **2026/10/21**: v1.0.1 基板レイアウト修正更新 GND配線の見直し
 - **2026/10/14**: v1.0.0 （GitHub開始時、安定版）
 
 </details>
