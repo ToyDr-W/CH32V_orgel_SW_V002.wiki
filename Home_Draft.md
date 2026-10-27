@@ -1,0 +1,125 @@
+Welcome to the CH32V_orgel_SW_V002 wiki!
+
+# 🧸 CH32Vマイコン搭載 電子オルゴール基板 (SW_V002)
+
+本プロジェクトは、名張市つつじが丘おもちゃ病院 院長Dr.大泉さま をはじめとする先達の修理事例やノウハウをリサーチし、その成果を共有・発展させる精神に基づき、糸魚川で活動する私（おもちゃクリニックゆりかご 代表ToyDr.わたなべ）の責任で公開しています。
+安価なマイコン **CH32V002** を使用し、IMA-ADPCMによる高音質な音声再生とおもちゃ修理への応用を目指した電子オルゴールプロジェクトです。
+各地のおもちゃ病院で活動するドクターの皆様が、各自で基板を発注・製作して修理やカスタマイズに活用できるよう、回路図・基板レイアウト・ソースコードを公開しています。
+
+---
+
+## 🌟 プロジェクトの概要と特徴
+- **低電圧で動作**: 最低動作電圧は2.0V(ADC使用時は2.4V)で、電池2本での運用に向いている。
+- **高音質再生**: SPI接続のフラッシュメモリ（または内蔵）から、IMA-ADPCM形式の音声をクリアに再生。
+- **おもちゃ修理に最適**: 8ピン/16/20ピンの回路をベースに、各種スイッチ（SW、CdS、CVD）による制御に対応。
+- **低コスト**: 10cm角の基板に6〜9枚を面付け可能（1枚あたり数十円の超低コスト）。
+<p align="center">
+<img width="24%" alt="SW_J4M6_CdS231018 (3)" src="https://github.com/user-attachments/assets/bfc35774-2e7f-43c2-8bd9-9ac9873b169d" />
+<img width="24%" alt="231120_kitty" src="https://github.com/user-attachments/assets/810be3ef-2e6a-45f4-9f3b-bd850fc3205d" />
+<img width="24%" alt="240401_Minnie" src="https://github.com/user-attachments/assets/4ca02377-3968-4ec9-8993-47ff92a22376" />
+<img width="24%" alt="241213_TOHMAS (0)" src="https://github.com/user-attachments/assets/abe6f792-50db-4320-bf66-75c55349ef76" />
+  <br>
+  <em>▲ 過去には CH32V003を使っていたが、電池2本での運用には無理があった。</em>
+</p>
+
+---
+
+## 🛠 仕様・動作パラメーター (技術情報)
+おもちゃの仕様に合わせて、ソースコード内のコメントアウトや設定値を調整して使用します。
+
+- **省エネ・省コスト**：電力消費効率に優れた`BTL=3`出力で、100均のおにぎり容器に収まる省スペース設計。
+- **特上レベルの音質**：SYSCLK 48MHz、PWM周期は 21.333μs、PWMステップ数 1024 などの優れた設計。
+- **ADPCMで音声再生**：外部SPIフラッシュの音源データを、IMA-ADPCM形式で高音質再生。
+- **豊かな音楽表現力**: オルゴール演奏は、約180曲の楽曲とエフェクト制御による豊かな音楽表現。
+- **楽しく遊べる設計**：多点SW、CdS光センサ、複数CVDタッチセンス、LED点滅をサポート。
+
+---
+
+## 📂 リポジトリの構成 (格納ファイル案内)
+
+本リポジトリには、開発元である `orgel1_4` パッケージをベースとした以下のプログラムおよび設計データが格納されています。
+
+| フォルダ・ファイル名 | 内容説明 | 主要な格納ファイル・要素 |
+| :---- | :--- | :--- |
+| **orgel1_4_260914** | CH32V電子オルゴール Ver1.4 プロジェクトロケーション | 開発環境ルートフォルダ、共通ファイルはビルド中に自動インクルードされるファイルあり要注意 |
+| ├── **orgel_SW_V002J4M6/** | 8ピン仕様マイコン用のプロジェクト環境 | `PY32F002.uvprojx`、`main.c`、`conf.bat` など |
+| ├── **orgel_SW_V002A4M6/** | 16ピン仕様マイコン用のプロジェクト環境 | `PY32F002.uvprojx`、`main.c`、`conf.bat` など |
+| ├── **orgel_SW_V002F4P6/** | 20ピン仕様マイコン用のプロジェクト環境 | `PY32F002.uvprojx`、`main.c`、`conf.bat` など |
+| ├── **Include/** | 共通のインクルード定義ファイル群 | 各種ヘッダーファイル（`.h`） |
+| └── **tool_song/** | 曲データのインデックス処理用ツール | `sss.bat`、`ttt.bat` など |
+| └── **tool_voice/** | 音声データの変換・処理用ツール群 | `txt2asm`、`txt2c`、`wav2hex`、`wav2txt` 等と出力（Release） |
+| └── **voice_xxxx/** | 音源データの書込み用ファイル | `xxxx.wav`、`wav2hex.bat`、`wavlist.txt` など |
+| **apl_xxxx.c** | プロジェクト共通のアプリ機能ソースコード | アプリ機能別の処理ロジック |
+| **common.c** | プロジェクト共通のコア処理ソースコード | 各ピン仕様共通の処理ロジック |
+| **dev_xxxx.c** | 共通化のためのデバイス設定ソースコード | デバイス別の処理ロジック |
+| **effect_XXXX.asm** | 内蔵効果音のソースコード | `effect_BLINKER.asm`、`effect_KANE.asm` など |
+| **enve_XXXX.asm** | オルゴール曲の減衰波形データ | `enve_EXP.asm`、`enve_TREMOLO.asm`、`enve_VIB.asm` など |
+| **func_xxxx.c** | プロジェクト共通の操作処理ソースコード | 操作別の処理ロジック |
+| **onpu_XXXX.asm** | オルゴール曲の音符データ群 | `onpu_ANPANMAN.asm` 〜 `onpu_FURUSATO.asm` など多数の楽曲データ |
+| **orgel.?** | オルゴールエンジン部 | `orgel.h`、`orgel.inc`、`orgel.c` |
+| **pitch_XXXX.asm** | ピッチ制御のソースコード | `song_ANPANMAN.asm` 〜 `song_FURUSATO.asm` など多数の楽曲データ |
+| **song_XXXX.asm** | オルゴール曲の設定ファイル群 | `song_ANPANMAN.asm` 〜 `song_FURUSATO.asm` など多数の楽曲データ |
+| **voice_XXXX.c** | 内蔵音声のソースコード | `voice_WAN.c`、`voice_DAME.c`、`voice_CHIKO.c` などの短い音声データ |
+| **wave_XXXX.asm** | オルゴール曲の音源波形データ | `wave_SIN14.asm`、`wave_RING3.asm`、`wave_SHEPARD.asm` など |
+
+---
+
+## 📊 回路図・基板レイアウト・プロトタイプ
+
+マイコン換装の技術も次世代への承継を考えて、簡単に新しい部品を使った回路が作れる「EasyEDA STD」と、連動して基板発注まで出来る「JLCPCB」で、オリジナル基板を作成しました。
+最新版のCH32V電子オルゴールをベースにして、過去のプロジェクトから思い入れのある音源データなどを取り込み、GitHubに追加登録しました。
+これで、今後のおもちゃ修理やリサイクルおもちゃ制作に使えそうなプロジェクトは、これを叩き台にして共同作業でカスタマイズすることが可能になります。
+
+回路図と基板レイアウトは、16ピンパッケージのデバイス用を例示しています。
+
+
+### ⚙ 回路図 (Circuit Schematic)
+<p align="center">
+<img width="80%" alt="CH32_oregl_SW_V002_SPI_BTL" src="https://github.com/user-attachments/assets/05166bad-8d05-4879-93a7-28d59aae803e" />
+  <br>
+  <em>▲ orgel_SW_V002A4M6 回路図</em>
+  <br>
+</p>
+<br>
+
+### 🗺 基板レイアウト (PCB Layout)
+
+<p align="center">
+<!-- 表面と裏面の画像を横に並べたい場合は、2つのimgタグを連続して書きます -->
+<img width="45%" alt="orgel_SW_V002_SPI_BTL (1)" src="https://github.com/user-attachments/assets/fab5f1a5-0a78-454f-90d3-118fac581908" />
+  <br>
+  <em>▲ 基板レイアウト表面（上：EasyEDAの画面 / 下：3Dイメージ）</em>
+  <br>
+  <br>
+<img width="45%" alt="orgel_SW_V002_SPI_BTL (2)" src="https://github.com/user-attachments/assets/dfc07324-f9dd-4af8-9f0d-7bb56758d3ce" />
+  <br>
+  <em>▲ 基板レイアウト裏面（メッシュGND仕様）</em>
+  <br>
+</p>
+  <br>
+
+### 💡 プロトタイプで面実装（SMD）の練習
+1. **手はんだ付けの練習**: 表面実装IC（CH32V等）のはんだ付けには、フラックスを活用するのがコツです。
+2. **CVDチューニング**: プロジェクトのメインソースでタッチセンスの微調整が可能。
+
+---
+
+## 🔄 改訂履歴 (Change Log)
+
+<details>
+<summary>クリックして詳細を展開 / Click to view details</summary>
+
+### 📄 本リポジトリの更新情報
+- **2026/10/21**: v1.0.1 基板レイアウト修正更新 GND配線の見直し
+- **2026/10/14**: v1.0.0 （GitHub開始時、安定版）
+
+</details>
+
+---
+
+## 📄 参考文献・リンク
+*※外部サイトは Ctrl（MacはCmd）キーを押しながらクリックすると別タブで開けます。*
+
+- **開発者ブログ**: [ＣＨ３２Ｖ電子オルゴールVer1_4 - 名張市つつじが丘おもちゃ病院 ↗](https://tutujith.blog.fc2.com/blog-entry-1080.html)
+- **解説ブログ**: [おもちゃ修理「電子カルテ」（ToyDr.わたなべ個人ブログ） ↗](https://blog.canpan.info/charts/archive/423)
+- **開発環境・基板設計ツール**: MounRiverStudio v1.92 / EasyEDA STD / JLCPCB
