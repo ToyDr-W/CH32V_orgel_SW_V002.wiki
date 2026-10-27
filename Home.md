@@ -52,6 +52,8 @@ Welcome to the CH32V_orgel_SW_V002 wiki!
 * **`orgel_SW_V002A4M6`**: 16ピンパッケージ、複数スイッチやセンサー制御、LEDなどを追加しやすく拡張性が高い。
 * **`orgel_SW_V002F4P6`**: 20ピンパッケージ、複数スイッチやセンサー制御、多数ポートでさらに拡張性が高い。
 
+#### [現時点の最新版のダウンロードリンクはコチラ](https://github.com/ToyDr-W/CH32V_orgel_SW_V002/archive/refs/heads/main.zip)
+
 ---
 
 ## 📂 リポジトリの構成 (格納ファイル案内)
