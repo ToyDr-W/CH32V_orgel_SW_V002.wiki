@@ -18,10 +18,9 @@ Welcome to the CH32V_orgel_SW_V002 wiki!
 - **省エネ・省スペース**：電力消費効率に優れた`BTL=3`出力で、狭小なおもちゃ内部に収まる省スペース設計。
 - **低コスト**: 10cm角の基板に6〜9枚を面付け可能（1枚あたり数十円の超低コスト）。
 <p align="center">
-<img width="24%" alt="SW_J4M6_CdS231018 (3)" src="https://github.com/user-attachments/assets/bfc35774-2e7f-43c2-8bd9-9ac9873b169d" />
-<img width="24%" alt="231120_kitty" src="https://github.com/user-attachments/assets/810be3ef-2e6a-45f4-9f3b-bd850fc3205d" />
-<img width="24%" alt="240401_Minnie" src="https://github.com/user-attachments/assets/4ca02377-3968-4ec9-8993-47ff92a22376" />
-<img width="24%" alt="241213_TOHMAS (0)" src="https://github.com/user-attachments/assets/abe6f792-50db-4320-bf66-75c55349ef76" />
+<img width="30%" alt="231120_kitty" src="https://github.com/user-attachments/assets/810be3ef-2e6a-45f4-9f3b-bd850fc3205d" />
+<img width="30%" alt="240401_Minnie" src="https://github.com/user-attachments/assets/4ca02377-3968-4ec9-8993-47ff92a22376" />
+<img width="30%" alt="241213_TOHMAS (0)" src="https://github.com/user-attachments/assets/abe6f792-50db-4320-bf66-75c55349ef76" />
   <br>
   <em>▲ 過去には CH32V003を使っていたが、電池2本での運用には無理があった。</em>
 </p>
