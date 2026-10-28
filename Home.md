@@ -135,6 +135,10 @@ Welcome to the CH32V_orgel_SW_V002 wiki!
 ### 💡 プロトタイプで面実装（SMD）の練習
 1. **手はんだ付けの練習**: 表面実装IC（CH32V等）のはんだ付けには、フラックスを活用するのがコツです。
 2. **CVDチューニング**: プロジェクトのメインソースでタッチセンスの微調整が可能。
+<p align="center">
+<img width="45%" alt="CH32_orgel" src="https://github.com/user-attachments/assets/eef6dacb-b707-45c1-9f7b-8bb05ef54404" />
+<br>
+</p>
 
 ---
 
