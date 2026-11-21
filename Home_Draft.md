@@ -11,6 +11,9 @@ Welcome to the CH32V_orgel_SW_V002 wiki!
 ## 🌟 プロジェクトの概要と特徴
 おもちゃの仕様に合わせて、ソースコード内のコメントアウトや設定値を調整して使用します。
 
+> 💬 **オリジナル [開発元のブログ ↗](https://tutujith.blog.fc2.com/blog-entry-91.html) から引用**  
+> 「おもちゃに使われているＩＣやマイコンが壊れている場合は修理を諦めてしまうことが多いと思うが、つつじが丘おもちゃ病院ではＰＩＣ、ＡＶＲ、ＳＴＭ３２、Ｒ８Ｃ、ＣＨ３２Ｖ等の廉価な１チップマイコンを使って、その代替品を作っている。」
+
 - **豊かな音楽表現力**: オルゴール演奏は、約180曲の楽曲とエフェクト制御による豊かな音楽表現。
 - **ADPCMで音声再生**: SPI接続のフラッシュメモリ（または内蔵）から、IMA-ADPCM形式の音声をコンカレントに再生可能。
 - **楽しく遊べる設計**：多点SW、CdS光センサ、複数CVDタッチセンス、LED点滅をサポート。
@@ -31,8 +34,8 @@ Welcome to the CH32V_orgel_SW_V002 wiki!
 本プログラム（CH32_orgelシリーズ）を活用し、おもちゃのマイコン換装やオルゴール化による修理（蘇生）に成功しましたら、ぜひ知見をご共有ください！
 皆様が残した1つのカルテが、全国の同志の「次の臨床」を支える大きな力になります。
 
-
-👉 **[おもちゃ修理・マイコン換装 報告フォームからカルテを投稿する](https://github.com/ToyDr-W/CH32_orgel_SW_V002/issues)**
+#### 👉 **[おもちゃ修理・マイコン換装 報告フォームからカルテを投稿する](https://github.com/ToyDr-W/CH32_orgel_SW_V002/issues)**
+（Issues画面右上の「New issue」ボタンをクリックし、報告フォームを選択）
 <p align="center">
   <br>
   <a href="https://youtu.be/pcVJL7qO2WE">
@@ -44,13 +47,30 @@ Welcome to the CH32V_orgel_SW_V002 wiki!
 
 ---
 
-## 🛠️ 対象プロジェクト（3モデル）
+### 🛠️ 対象プロジェクト（3モデル）
 
 マイコンのPWM出力を活用したBTL駆動に対応する3つのモデルを同梱しています。
 
 * **`orgel_SW_V002J4M6`**: 省スペースな8ピンパッケージ、スイッチ切り替えとBTL駆動を両立した小型おもちゃ向け。
 * **`orgel_SW_V002A4M6`**: 16ピンパッケージ、複数スイッチやセンサー制御、LEDなどを追加しやすく拡張性が高い。
 * **`orgel_SW_V002F4P6`**: 20ピンパッケージ、複数スイッチやセンサー制御、多数ポートでさらに拡張性が高い。
+
+
+> [!NOTE]
+> ### 📥 最新データのダウンロードについて（v1.2.0正式リリースまで）
+> 開発元（名張市つつじが丘おもちゃ病院様）の公開ダウンロードファイルは随時更新されます。次のアップデートがあったときは、本リポジトリへの反映は しばらく様子を見て、安定後に **v1.2.0（安定版）** としてリリース予定です。
+> 
+>> それまでの間、最新の回路図およびプログラム一式をダウンロードするには、 リポジトリTOPページ右上にある緑色の [ <> Code ] ボタンをクリックし、メニューの一番下にある Download ZIP から一括ダウンロードできます。 
+> 若しくは、[ここをクリックしてください。 ⬇️](https://github.com/ToyDr-W/CH32V_orgel_SW_V002/archive/refs/heads/main.zip)
+> ダウンロード（52.0 MBのZIPファイル）が直ちに開始されます。
+>
+> ---
+>
+> ### 📥 Downloading the Latest Data (Prior to v1.2.0 Official Release)
+> The file made available for download by the developer (Nabari City Tsutsujigaoka Toy Hospital) is updated periodically. When a new update is released, it will not be immediately incorporated into this repository; instead, we will monitor it for a while, and once it has proven stable, we plan to release it as **v1.2.0 (stable version)**.
+> 
+> In the meantime, [please click here to download ⬇️](https://github.com/ToyDr-W/CH32V_orgel_SW_V002/archive/refs/heads/main.zip) the latest circuit diagrams and the complete set of programs. The download (a 52.0 MB ZIP file) will begin immediately.
+> 
 
 ---
 
@@ -118,6 +138,10 @@ Welcome to the CH32V_orgel_SW_V002 wiki!
 ### 💡 プロトタイプで面実装（SMD）の練習
 1. **手はんだ付けの練習**: 表面実装IC（CH32V等）のはんだ付けには、フラックスを活用するのがコツです。
 2. **CVDチューニング**: プロジェクトのメインソースでタッチセンスの微調整が可能。
+<p align="center">
+<img width="45%" alt="CH32_orgel" src="https://github.com/user-attachments/assets/eef6dacb-b707-45c1-9f7b-8bb05ef54404" />
+<br>
+</p>
 
 ---
 
