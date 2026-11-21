@@ -19,7 +19,6 @@ Welcome to the CH32V_orgel_SW_V002 wiki!
 - **楽しく遊べる設計**：多点SW、CdS光センサ、複数CVDタッチセンス、LED点滅をサポート。
 - **おもちゃ修理に最適**: 8ピン/16/20ピンの回路をベースに、各種スイッチ（SW、CdS、CVD）による制御に対応。
 - **省エネ・省スペース**：電力消費効率に優れた`BTL=3`出力で、狭小なおもちゃ内部に収まる省スペース設計。
-- **低コスト**: 10cm角の基板に6〜9枚を面付け可能（1枚あたり数十円の超低コスト）。
 <p align="center">
 <img width="30%" alt="231120_kitty" src="https://github.com/user-attachments/assets/810be3ef-2e6a-45f4-9f3b-bd850fc3205d" />
 <img width="25%" alt="240401_Minnie" src="https://github.com/user-attachments/assets/4ca02377-3968-4ec9-8993-47ff92a22376" />
@@ -58,7 +57,7 @@ Welcome to the CH32V_orgel_SW_V002 wiki!
 
 > [!NOTE]
 > ### 📥 最新データのダウンロードについて（v1.2.0正式リリースまで）
-> 開発元（名張市つつじが丘おもちゃ病院様）の公開ダウンロードファイルは随時更新されます。次のアップデートがあったときは、本リポジトリへの反映は しばらく様子を見て、安定後に **v1.2.0（安定版）** としてリリース予定です。
+> 開発元（名張市つつじが丘おもちゃ病院様）の公開ダウンロードファイルは随時更新されます。次のアップデートがあったときは、本リポジトリへの反映は 2週間ほど様子を見て、安定後に **v1.2.0（安定版）** としてリリース予定です。
 > 
 >> それまでの間、最新の回路図およびプログラム一式をダウンロードするには、 リポジトリTOPページ右上にある緑色の [ <> Code ] ボタンをクリックし、メニューの一番下にある Download ZIP から一括ダウンロードできます。 
 > 若しくは、[ここをクリックしてください。 ⬇️](https://github.com/ToyDr-W/CH32V_orgel_SW_V002/archive/refs/heads/main.zip)
@@ -80,7 +79,7 @@ Welcome to the CH32V_orgel_SW_V002 wiki!
 
 | フォルダ・ファイル名 | 内容説明 | 主要な格納ファイル・要素 |
 | :---- | :--- | :--- |
-| **orgel1_4_260914** | CH32V電子オルゴール Ver1.4 プロジェクトロケーション | 開発環境ルートフォルダ、共通ファイルはビルド中に自動インクルードされるファイルあり要注意 |
+| **orgel1_4_261121** | CH32V電子オルゴール Ver1.4 プロジェクトロケーション | 開発環境ルートフォルダ（新）、共通ファイルはビルド中に自動インクルードされるファイルあり要注意 |
 | ├── **orgel_SW_V002J4M6/** | 8ピン仕様マイコン用のプロジェクト環境 | `PY32F002.uvprojx`、`main.c`、`conf.bat` など |
 | ├── **orgel_SW_V002A4M6/** | 16ピン仕様マイコン用のプロジェクト環境 | `PY32F002.uvprojx`、`main.c`、`conf.bat` など |
 | ├── **orgel_SW_V002F4P6/** | 20ピン仕様マイコン用のプロジェクト環境 | `PY32F002.uvprojx`、`main.c`、`conf.bat` など |
@@ -100,6 +99,8 @@ Welcome to the CH32V_orgel_SW_V002 wiki!
 | **song_XXXX.asm** | オルゴール曲の設定ファイル群 | `song_ANPANMAN.asm` 〜 `song_FURUSATO.asm` など多数の楽曲データ |
 | **voice_XXXX.c** | 内蔵音声のソースコード | `voice_WAN.c`、`voice_DAME.c`、`voice_CHIKO.c` などの短い音声データ |
 | **wave_XXXX.asm** | オルゴール曲の音源波形データ | `wave_SIN14.asm`、`wave_RING3.asm`、`wave_SHEPARD.asm` など |
+| :---- | :--- | :--- |
+| **orgel1_4_260914** | CH32V電子オルゴール Ver1.4 プロジェクトロケーション | 開発環境ルートフォルダ（旧）、フォルダ構成は上記と同じ
 
 ---
 
@@ -107,12 +108,12 @@ Welcome to the CH32V_orgel_SW_V002 wiki!
 
 マイコン換装の技術も次世代への承継を考えて、簡単に新しい部品を使った回路が作れる「EasyEDA STD」と、連動して基板発注まで出来る「JLCPCB」で、オリジナル基板を作成しました。
 
-回路図と基板レイアウトは、16ピンパッケージのデバイス用を例示しています。
+回路図と基板レイアウトは、8ピンパッケージのデバイス用を例示しています。
 
 
 ### ⚙ 回路図 (Circuit Schematic)
 <p align="center">
-<img width="80%" alt="CH32_oregl_SW_V002_SPI_BTL" src="https://github.com/user-attachments/assets/05166bad-8d05-4879-93a7-28d59aae803e" />
+
   <br>
   <em>▲ orgel_SW_V002A4M6 回路図</em>
   <br>
@@ -123,12 +124,12 @@ Welcome to the CH32V_orgel_SW_V002 wiki!
 
 <p align="center">
 <!-- 表面と裏面の画像を横に並べたい場合は、2つのimgタグを連続して書きます -->
-<img width="45%" alt="orgel_SW_V002_SPI_BTL (1)" src="https://github.com/user-attachments/assets/fab5f1a5-0a78-454f-90d3-118fac581908" />
+
   <br>
   <em>▲ 基板レイアウト表面（上：EasyEDAの画面 / 下：3Dイメージ）</em>
   <br>
   <br>
-<img width="45%" alt="orgel_SW_V002_SPI_BTL (2)" src="https://github.com/user-attachments/assets/dfc07324-f9dd-4af8-9f0d-7bb56758d3ce" />
+
   <br>
   <em>▲ 基板レイアウト裏面（メッシュGND仕様）</em>
   <br>
@@ -137,9 +138,9 @@ Welcome to the CH32V_orgel_SW_V002 wiki!
 
 ### 💡 プロトタイプで面実装（SMD）の練習
 1. **手はんだ付けの練習**: 表面実装IC（CH32V等）のはんだ付けには、フラックスを活用するのがコツです。
-2. **CVDチューニング**: プロジェクトのメインソースでタッチセンスの微調整が可能。
+2. **低コスト**: 10cm角の基板に6〜9枚を面付け可能（1枚あたり数十円の超低コスト）。
 <p align="center">
-<img width="45%" alt="CH32_orgel" src="https://github.com/user-attachments/assets/eef6dacb-b707-45c1-9f7b-8bb05ef54404" />
+
 <br>
 </p>
 
