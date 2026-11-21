@@ -99,7 +99,7 @@ Welcome to the CH32V_orgel_SW_V002 wiki!
 | **song_XXXX.asm** | オルゴール曲の設定ファイル群 | `song_ANPANMAN.asm` 〜 `song_FURUSATO.asm` など多数の楽曲データ |
 | **voice_XXXX.c** | 内蔵音声のソースコード | `voice_WAN.c`、`voice_DAME.c`、`voice_CHIKO.c` などの短い音声データ |
 | **wave_XXXX.asm** | オルゴール曲の音源波形データ | `wave_SIN14.asm`、`wave_RING3.asm`、`wave_SHEPARD.asm` など |
-| :---- | :--- | :--- |
+| ---- | --- | --- |
 | **orgel1_4_260914** | CH32V電子オルゴール Ver1.4 プロジェクトロケーション | 開発環境ルートフォルダ（旧）、フォルダ構成は上記と同じ
 
 ---
