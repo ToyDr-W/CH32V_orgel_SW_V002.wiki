@@ -151,6 +151,11 @@ Welcome to the CH32V_orgel_SW_V002 wiki!
 <summary>クリックして詳細を展開 / Click to view details</summary>
 
 ### 📄 本リポジトリの更新情報
+- **2026/11/26**: v1.1.3 （評価版を暫定公開） 専用の `wiki/v1.1.3_Proto` を追加、`wiki/Home` を更新
+- **2026/11/26**: v1.1.2 16ピン用の回路図・基板レイアウト例を `wiki/Home_draft` に追加更新
+- **2026/11/25**: v1.1.1 8ピン用の回路図・基板レイアウト例を `wiki/Home_draft` に追加更新
+- **2026/11/22**: v1.1.0 改版作業用フォルダ `orgel1_4_261121/`を追加、`wiki/Home_draft` に下書き
+
 - **2026/10/27**: v1.0.2 `README` と `wiki` に、**おもちゃ修理・マイコン換装 報告フォーム** を追加
 - **2026/10/21**: v1.0.1 基板レイアウト修正更新 GND配線の見直し
 - **2026/10/14**: v1.0.0 （GitHub開始時、安定版）
@@ -162,6 +167,6 @@ Welcome to the CH32V_orgel_SW_V002 wiki!
 ## 📄 参考文献・リンク
 *※外部サイトは Ctrl（MacはCmd）キーを押しながらクリックすると別タブで開けます。*
 
-- **開発者ブログ**: [ＣＨ３２Ｖ電子オルゴールVer1_4 - 名張市つつじが丘おもちゃ病院 ↗](https://tutujith.blog.fc2.com/blog-entry-1080.html)
+- **開発者ブログ**: [ＣＨ３２Ｖ電子オルゴールVer1_4 - 名張市つつじが丘おもちゃ病院 ↗](https://tutujith.blog.fc2.com/blog-entry-1094.html)
 - **解説ブログ**: [おもちゃ修理「電子カルテ」（ToyDr.わたなべ個人ブログ） ↗](https://blog.canpan.info/charts/archive/423)
 - **開発環境・基板設計ツール**: MounRiverStudio v1.92 / EasyEDA STD / JLCPCB
