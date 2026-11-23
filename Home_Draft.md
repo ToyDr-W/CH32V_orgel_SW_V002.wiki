@@ -133,7 +133,7 @@ Welcome to the CH32V_orgel_SW_V002 wiki!
   <br>
 <img width="60%" alt="orgel_V002J4M6_CONF5 (3)" src="https://github.com/user-attachments/assets/3b2775dc-2b27-4b8e-a23d-046fd101463d" />
   <br>
-  <em>▲ 基板レイアウト裏面（メッシュGND仕様）</em>
+  <em>▲ 基板レイアウト裏面（ベタGND仕様）</em>
   <br>
 </p>
   <br>
