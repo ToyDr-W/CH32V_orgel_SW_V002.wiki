@@ -113,9 +113,9 @@ Welcome to the CH32V_orgel_SW_V002 wiki!
 
 ### ⚙ 回路図 (Circuit Schematic)
 <p align="center">
-
+<img width="80%" alt="orgel_V002J4M6_CONF5" src="https://github.com/user-attachments/assets/5077b0ae-d3c7-4fb7-b599-94d7235b52d9" />
   <br>
-  <em>▲ orgel_SW_V002A4M6 回路図</em>
+  <em>▲ orgel_SW_V002J4M6_CONF5 回路図</em>
   <br>
 </p>
 <br>
@@ -124,12 +124,14 @@ Welcome to the CH32V_orgel_SW_V002 wiki!
 
 <p align="center">
 <!-- 表面と裏面の画像を横に並べたい場合は、2つのimgタグを連続して書きます -->
-
+<img width="60%" alt="orgel_V002J4M6_CONF5 (1)" src="https://github.com/user-attachments/assets/a79aa2c7-5619-46aa-b284-82275ac0e94e" />
+  <br>
+<img width="60%" alt="orgel_V002J4M6_CONF5 (2)" src="https://github.com/user-attachments/assets/5d7504c2-24db-4223-86c6-167a37946e67" />
   <br>
   <em>▲ 基板レイアウト表面（上：EasyEDAの画面 / 下：3Dイメージ）</em>
   <br>
   <br>
-
+<img width="60%" alt="orgel_V002J4M6_CONF5 (3)" src="https://github.com/user-attachments/assets/3b2775dc-2b27-4b8e-a23d-046fd101463d" />
   <br>
   <em>▲ 基板レイアウト裏面（メッシュGND仕様）</em>
   <br>
